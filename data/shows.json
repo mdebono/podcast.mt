@@ -3,7 +3,7 @@
     "slug": "jon-mallia-podcast",
     "name": "Jon Mallia Podcast",
     "nameMt": "Il-Podcast ta' Jon",
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "", "mt": "L-aktar Podcast popolari f'Malta. Diskussjoni ħielsa fejn niltaqa' ma' kull xorta ta’ persuna biex niddiskutu kull xorta ta’ ħsieb. Bla agenda. Bla ċensura." },
     "rssUrl": "https://anchor.fm/s/53bc2b60/podcast/rss",
     "spotifyId": "21VktFAh3Ghs7PuLrle31o",
     "language": ["mt"],
@@ -12,7 +12,8 @@
     "origin": "mt",
     "links": {
       "spotify": "https://open.spotify.com/show/21VktFAh3Ghs7PuLrle31o",
-      "web": "https://jonmallia.mt"
+      "web": "https://jonmallia.mt",
+      "apple": "https://podcasts.apple.com/mt/podcast/jon-mallia-podcast/id1567796049"
     },
     "featured": false,
     "active": true
@@ -21,15 +22,16 @@
     "slug": "il-kazin",
     "name": "Il-Każin",
     "nameMt": "Il-Każin",
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "Il-Każin combines the academic debate format with Malta's vibrant Każin culture: a two-vs-two debate series hosted by Jon Mallia, tackling contentious subjects such as religion, abortion, drugs and marriage.", "mt": "" },
     "rssUrl": null,
     "spotifyId": "1YEgsAQy3wy4ZWSknivz2B",
     "language": ["mt"],
-    "tags": [],
-    "host": "Il-Każin",
+    "tags": ["politics", "culture"],
+    "host": "Jon Mallia",
     "origin": "mt",
     "links": {
-      "spotify": "https://open.spotify.com/show/1YEgsAQy3wy4ZWSknivz2B"
+      "spotify": "https://open.spotify.com/show/1YEgsAQy3wy4ZWSknivz2B",
+      "web": "https://www.go.com.mt/tv/il-kazin/"
     },
     "featured": false,
     "active": true
@@ -38,7 +40,7 @@
     "slug": "il-podcast-tal-parlament",
     "name": "Il-Podcast tal-Parlament",
     "nameMt": "Il-Podcast tal-Parlament",
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "", "mt": "Dan il-Podcast huwa ġabra inuffiċjali tas-seduti tal-Parlament ta' Malta. Is-seduti jiġu ppublikati hawn il-ġurnata ta' wara li jseħħu." },
     "rssUrl": "https://parlament.podcast.mt/rss/podcast.rss",
     "spotifyId": "41wjGno413H9zT7NEJZxs6",
     "language": ["mt"],
@@ -47,7 +49,8 @@
     "origin": "mt",
     "links": {
       "spotify": "https://open.spotify.com/show/41wjGno413H9zT7NEJZxs6",
-      "web": "https://parlament.podcast.mt"
+      "web": "https://parlament.podcast.mt",
+      "apple": "https://podcasts.apple.com/mt/podcast/il-podcast-tal-parlament/id1657492240"
     },
     "featured": false,
     "active": true
@@ -56,15 +59,17 @@
     "slug": "il-hass-mal-bass",
     "name": "Il-Ħass mal-Bass",
     "nameMt": "Il-Ħass mal-Bass",
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "", "mt": "Il-poddata ideali għal min iħobb iħallat il-ħass mal-bass, miġjub lilkom minn Kurt u Sarah." },
     "rssUrl": "https://anchor.fm/s/f5a18c90/podcast/rss",
     "spotifyId": "3dxgY3UVDalGX5N1Grqtu5",
     "language": ["mt"],
-    "tags": [],
+    "tags": ["education"],
     "host": "Kurt u Sarah",
     "origin": "mt",
     "links": {
-      "spotify": "https://open.spotify.com/show/3dxgY3UVDalGX5N1Grqtu5"
+      "spotify": "https://open.spotify.com/show/3dxgY3UVDalGX5N1Grqtu5",
+      "apple": "https://podcasts.apple.com/mt/podcast/il-%C4%A7ass-mal-bass/id1693190202",
+      "web": "https://ilhassmalbass.podbean.com"
     },
     "featured": false,
     "active": true
@@ -73,16 +78,17 @@
     "slug": "bajd-u-bejken",
     "name": "Bajd u Bejken",
     "nameMt": "Bajd u Bejken",
-    "description": { "en": "", "mt": "" },
-    "rssUrl": null,
+    "description": { "en": "", "mt": "Cajt vojt, kliem baxx u xejn serjeta! 🍳🥓" },
+    "rssUrl": "https://anchor.fm/s/e828aa80/podcast/rss",
     "spotifyId": "0nL1JzNXI5UsM4VnUVzgTv",
     "language": ["mt"],
-    "tags": [],
+    "tags": ["comedy"],
     "host": "SandMax24 u JD Patrick",
     "origin": "mt",
     "links": {
       "spotify": "https://open.spotify.com/show/0nL1JzNXI5UsM4VnUVzgTv",
-      "web": "https://bajdubejken.com"
+      "web": "https://bajdubejken.com",
+      "apple": "https://podcasts.apple.com/mt/podcast/bajd-u-bejken/id1896864740"
     },
     "featured": false,
     "active": true
@@ -99,7 +105,8 @@
     "host": "MaltaToday",
     "origin": "mt",
     "links": {
-      "spotify": "https://open.spotify.com/show/3mXqlq3Dr7aEN3iuIGtb4Q"
+      "spotify": "https://open.spotify.com/show/3mXqlq3Dr7aEN3iuIGtb4Q",
+      "web": "https://www.maltatoday.com.mt"
     },
     "featured": false,
     "active": true
@@ -108,15 +115,17 @@
     "slug": "the-she-word",
     "name": "The SHE Word",
     "nameMt": null,
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "Conversations that women rarely have but really should: open and honest discussions about the topics that affect us as women but are rarely shared.", "mt": "" },
     "rssUrl": "https://media.rss.com/theinterviewer/feed.xml",
     "spotifyId": "1gz6YeNVeQicM9enj1xN6K",
     "language": ["en"],
-    "tags": [],
+    "tags": ["culture", "business"],
     "host": "Trudy Kerr",
     "origin": "mt",
     "links": {
-      "spotify": "https://open.spotify.com/show/1gz6YeNVeQicM9enj1xN6K"
+      "spotify": "https://open.spotify.com/show/1gz6YeNVeQicM9enj1xN6K",
+      "apple": "https://podcasts.apple.com/mt/podcast/the-she-word/id1567373252",
+      "web": "https://rss.com/podcasts/theinterviewer"
     },
     "featured": false,
     "active": true
@@ -125,7 +134,7 @@
     "slug": "timestalk",
     "name": "TimesTalk",
     "nameMt": null,
-    "description": { "en": "", "mt": "" },
+    "description": { "en": "A Times of Malta podcast that takes a closer look at the stories shaping Malta today. Hosted by award-winning journalist and assistant editor Mark Laurence Zammit.", "mt": "" },
     "rssUrl": "https://feeds.captivate.fm/times-talk-times-of-malta/",
     "spotifyId": "5SGnnhdk6VfZ5Xlq2O347z",
     "language": ["en"],
@@ -134,7 +143,8 @@
     "origin": "mt",
     "links": {
       "spotify": "https://open.spotify.com/show/5SGnnhdk6VfZ5Xlq2O347z",
-      "web": "https://timesofmalta.com/news/timestalk"
+      "web": "https://timesofmalta.com/news/timestalk",
+      "apple": "https://podcasts.apple.com/mt/podcast/times-talk-by-times-of-malta/id1508197205"
     },
     "featured": false,
     "active": true
