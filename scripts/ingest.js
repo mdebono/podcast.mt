@@ -15,6 +15,7 @@ import { createHash } from 'crypto';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { XMLParser } from 'fast-xml-parser';
+import { stripHtml } from './text.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -115,7 +116,7 @@ function parseRSS(xml, showSlug) {
     return {
       showSlug,
       guid: String(item.guid?.['#text'] ?? item.guid ?? item.link ?? ''),
-      title: item.title ?? '',
+      title: stripHtml(item.title ?? ''),
       description: stripHtml(
         item['itunes:summary'] ?? item.description ?? ''
       ).slice(0, 300),
@@ -133,10 +134,6 @@ function parseRSS(xml, showSlug) {
   });
 
   return { showMeta, episodes };
-}
-
-function stripHtml(str) {
-  return String(str).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').trim();
 }
 
 function toIso(dateStr) {
