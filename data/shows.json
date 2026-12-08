@@ -148,5 +148,22 @@
     },
     "featured": false,
     "active": true
+  },
+  {
+    "slug": "aphroconfuso",
+    "name": "Aphroconfuso",
+    "nameMt": "Aphroconfuso",
+    "description": { "en": "Audio versions of the work in Aphroconfuso, a non-profit Maltese-language literary journal and publisher run by authors: stories, editorial notes, talks and more.", "mt": "Verżjoni awdjo ta’ kull xogħol li jidher fil-ġurnal letterarju Aphroconfuso, noti editorjali, taħditiet, eċċ." },
+    "rssUrl": "https://feeds.acast.com/public/shows/aphroconfuso",
+    "spotifyId": null,
+    "language": ["mt"],
+    "tags": ["culture", "education"],
+    "host": "Aphroconfuso",
+    "origin": "mt",
+    "links": {
+      "web": "https://aphroconfuso.mt"
+    },
+    "featured": false,
+    "active": true
   }
 ]
