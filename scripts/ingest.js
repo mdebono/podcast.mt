@@ -15,6 +15,7 @@ import { createHash } from 'crypto';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { XMLParser } from 'fast-xml-parser';
+import { stripHtml } from './text.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -133,37 +134,6 @@ function parseRSS(xml, showSlug) {
   });
 
   return { showMeta, episodes };
-}
-
-const NAMED_ENTITIES = {
-  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
-  ndash: '–', mdash: '—', hellip: '…', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
-};
-
-/** Decode the common named and numeric HTML entities (the parser leaves them as-is) */
-function decodeEntities(str) {
-  return str.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (match, ent) => {
-    if (ent[0] === '#') {
-      const code = ent[1].toLowerCase() === 'x' ? parseInt(ent.slice(2), 16) : parseInt(ent.slice(1), 10);
-      try {
-        return String.fromCodePoint(code);
-      } catch {
-        return match;
-      }
-    }
-    return NAMED_ENTITIES[ent.toLowerCase()] ?? match;
-  });
-}
-
-/**
- * Plain text from feed HTML. Feeds often send escaped markup (&lt;p&gt;...),
- * so decode first, then strip tags, then decode again for doubly-escaped text.
- */
-function stripHtml(str) {
-  const text = decodeEntities(String(str))
-    .replace(/<\/(p|div|li|h[1-6])>|<br\s*\/?>/gi, ' ')
-    .replace(/<[^>]*>/g, '');
-  return decodeEntities(text).replace(/\s+/g, ' ').trim();
 }
 
 function toIso(dateStr) {
